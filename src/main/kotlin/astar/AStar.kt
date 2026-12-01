@@ -27,7 +27,7 @@ fun <K> findShortestPathByPredicate(
             return GraphSearchResult(start, null, seenPoints)
         }
 
-        val (currentVertex, currentScore) = toVisit.remove()
+        val [currentVertex, currentScore] = toVisit.remove()
         endVertex = if (endFunction(currentVertex)) currentVertex else null
 
         val nextPoints = neighbours(currentVertex)

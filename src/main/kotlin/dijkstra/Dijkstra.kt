@@ -8,7 +8,7 @@ fun <T> calculateShortestPathFromSource(source: Node<T>) {
     while (unsettledNodes.isNotEmpty()) {
         val currentNode = getLowestDistanceNode(unsettledNodes)
         unsettledNodes -= currentNode
-        for ((adjacentNode, edgeWeigh) in currentNode.adjacentNodes) {
+        for ([adjacentNode, edgeWeigh] in currentNode.adjacentNodes) {
             if (adjacentNode !in settledNodes) {
                 calculateMinimumDistance(adjacentNode, edgeWeigh, currentNode)
                 unsettledNodes += adjacentNode

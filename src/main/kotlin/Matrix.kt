@@ -166,7 +166,7 @@ fun <T> Matrix<T>.switch(from: Coordinate, to: Coordinate) {
 }
 
 fun <T> Matrix<T>.find(predicate: (T) -> Boolean): Coordinate? {
-    for ((y, row) in withIndex()) {
+    for ([y, row] in withIndex()) {
         row.forEachIndexed { x, value ->
             if (predicate(value)) {
                 return Coordinate(x, y)
