@@ -22,7 +22,6 @@ dependencies {
 kotlin {
     compilerOptions {
         jvmTarget = JVM_25
-        freeCompilerArgs.add("-Xname-based-destructuring=complete")
     }
 }
 
