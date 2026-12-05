@@ -14,14 +14,18 @@ interface Day {
 
             println(day::class.simpleName)
 
-            measureTimedValue { day.partOne(filename, verbose) }.run {
-                println("Part One: $value\t($duration)")
+            fun runPart(function: (String, Boolean) -> Any, name: String) {
+                try {
+                    measureTimedValue { function(filename, verbose) }.run {
+                        println("$name: $value\t($duration)")
+                    }
+                } catch(_: NotImplementedError) {
+                    println("$name: <not implemented")
+                }
             }
 
-            measureTimedValue { day.partTwo(filename, verbose) }.run {
-                println("Part Two: $value\t($duration)")
-            }
-
+            runPart(day::partOne, "Part One")
+            runPart(day::partTwo, "Part Two")
         }
 
         private fun Day() =
