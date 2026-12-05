@@ -71,10 +71,10 @@ class Day02 : Day {
     }.toMap()
 
     companion object : Day.Main("Day02.txt") {
+
+        private const val PATTERN = "roygbv"
+
         @JvmStatic
         fun main(args: Array<String>) = main()
     }
 }
-
-private const val PATTERN = "roygbv"
-
