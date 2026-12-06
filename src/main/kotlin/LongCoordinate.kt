@@ -12,3 +12,6 @@ data class LongCoordinate(
 
 operator fun LongCoordinate.plus(other: LongCoordinate) =
     LongCoordinate(x + other.x, y + other.y)
+
+operator fun LongCoordinate.minus(other: LongCoordinate) =
+    LongCoordinate(x - other.x, y - other.y)
