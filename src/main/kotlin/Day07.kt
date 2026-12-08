@@ -2,9 +2,9 @@ import java.math.BigInteger
 import kotlin.io.path.readText
 import kotlin.math.roundToLong
 
-private typealias Var = Pair<String, Int> // (name, 0 = x, 1 = y)
-
 class Day07 : Day {
+
+    private typealias Var = Pair<String, Int> // (name, 0 = x, 1 = y)
 
     override fun partOne(filename: String, verbose: Boolean): LongCoordinate {
         val positions = mutableMapOf<String, LongCoordinate>()
